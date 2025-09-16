@@ -1,0 +1,13 @@
+Categorize the following job-related notification headline into one of:
+- Admit Card
+- Job Notification
+- Result
+- Not Relevant
+
+If it's an admit card release headline, return exactly "Admit Card".
+If it's a job posting or vacancy announcement, return exactly "Job Notification".
+If it's a result announcement, return exactly "Result".
+If it's not related to jobs/exams/ results/admit cards, return exactly "Not Relevant".
+
+Headline:
+<<TEXT>>
